@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Milk Predictor</string>
+
+    <string name="dairy_icon">Dairy icon</string>
+    <string name="improved_cow_icon">Improved breed cow icon</string>
+    <string name="crossbred_icon">Crossbred cattle icon</string>
+    <string name="indigenous_icon">Indigenous cattle icon</string>
+    <string name="forage_icon">Forage production icon</string>
+    <string name="temperature_icon">Temperature icon</string>
+    <string name="sunshine_icon">Sunshine icon</string>
+    <string name="rain_days_icon">Rainy days icon</string>
+    <string name="precipitation_icon">Precipitation icon</string>
+    <string name="milk_result_icon">Milk result icon</string>
+
+</resources>

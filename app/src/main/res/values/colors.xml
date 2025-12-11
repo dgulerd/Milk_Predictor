@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="hintColor">#524B4B</color>
+    <color name="bgColor">#C7E3F0</color>
+
+
+    <!-- Primary Colors -->
+    <color name="primary">#3F51B5</color>
+    <color name="primary_dark">#4F378B</color>
+    <color name="primary_light">#EADDFF</color>
+    <color name="primary_container">#E0F6FB</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#21005D</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#625B71</color>
+    <color name="secondary_dark">#4A4458</color>
+    <color name="secondary_light">#E8DEF8</color>
+    <color name="secondary_container">#E8DEF8</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_secondary_container">#1D192B</color>
+
+    <!-- Tertiary Colors -->
+    <color name="tertiary">#7D5260</color>
+    <color name="tertiary_container">#FFD8E4</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="on_tertiary_container">#31111D</color>
+
+    <!-- Surface Colors -->
+    <color name="surface">#FFFBFE</color>
+    <color name="surface_dark">#1C1B1F</color>
+    <color name="surface_variant">#E7E0EC</color>
+    <color name="surface_container">#F3EDF7</color>
+    <color name="surface_container_low">#F7F2FA</color>
+    <color name="surface_container_lowest">#FFFFFF</color>
+    <color name="surface_container_high">#ECE6F0</color>
+    <color name="surface_container_highest">#E6E0E9</color>
+    <color name="surface_bright">#FFFBFE</color>
+    <color name="surface_dim">#DED8E1</color>
+
+    <!-- On Surface Colors (Text/Icons on surfaces) -->
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#49454F</color>
+    <color name="on_surface_light">#1C1B1F</color>
+    <color name="on_surface_dark">#E6E1E5</color>
+
+    <!-- Background Colors -->
+    <color name="background">#FFFBFE</color>
+    <color name="on_background">#1C1B1F</color>
+
+    <!-- Error Colors -->
+    <color name="error">#B3261E</color>
+    <color name="error_container">#F9DEDC</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_error_container">#410E0B</color>
+
+    <!-- Outline Colors -->
+    <color name="outline">#79747E</color>
+    <color name="outline_variant">#CAC4D0</color>
+
+    <!-- Inverse Colors -->
+    <color name="inverse_surface">#313033</color>
+    <color name="inverse_on_surface">#F4EFF4</color>
+    <color name="inverse_primary">#D0BCFF</color>
+
+    <!-- Scrim (Overlay) -->
+    <color name="scrim">#000000</color>
+
+    <!-- Shadow -->
+    <color name="shadow">#000000</color>
+
+    <!-- Custom Colors for Dairy App -->
+    <color name="cattle_primary">#4CAF50</color>
+    <color name="cattle_secondary">#8BC34A</color>
+    <color name="forage_green">#2E7D32</color>
+    <color name="temperature_orange">#FF9800</color>
+    <color name="sunshine_yellow">#FFC107</color>
+    <color name="precipitation_blue">#2196F3</color>
+    <color name="rainy_day_blue">#1976D2</color>
+
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_shadow">#1A000000</color>
+    <color name="card_stroke">#1F000000</color>
+    <color name="card_elevated">#F5F5F5</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#49454F</color>
+    <color name="text_tertiary">#79747E</color>
+    <color name="text_disabled">#9E9E9E</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- Button Colors -->
+    <color name="button_background">#6750A4</color>
+    <color name="button_text">#FFFFFF</color>
+    <color name="button_disabled">#E0E0E0</color>
+    <color name="button_disabled_text">#9E9E9E</color>
+
+    <!-- Icon Tints -->
+    <color name="icon_primary">#6750A4</color>
+    <color name="icon_secondary">#625B71</color>
+    <color name="icon_disabled">#9E9E9E</color>
+    <color name="icon_on_primary">#FFFFFF</color>
+    <color name="icon_on_surface">#1C1B1F</color>
+
+    <!-- Status Colors -->
+    <color name="success">#2E7D32</color>
+    <color name="warning">#F57C00</color>
+    <color name="info">#0288D1</color>
+    <color name="danger">#D32F2F</color>
+
+    <!-- Divider Colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="divider_dark">#424242</color>
+
+    <!-- Input Field Colors -->
+    <color name="input_background">#FFFFFF</color>
+    <color name="input_border">#BDBDBD</color>
+    <color name="input_border_focused">#6750A4</color>
+    <color name="input_hint">#9E9E9E</color>
+    <color name="input_text">#212121</color>
+    <color name="input_error">#D32F2F</color>
+
+    <!-- Progress/Status Colors -->
+    <color name="progress_background">#E0E0E0</color>
+    <color name="progress_foreground">#6750A4</color>
+
+    <!-- App Specific Theme Colors -->
+    <color name="dairy_primary">#6A1B9A</color>
+    <color name="dairy_secondary">#AB47BC</color>
+    <color name="farm_green">#388E3C</color>
+    <color name="milk_white">#FFF3E0</color>
+    <color name="cream_yellow">#FFECB3</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_improved">#4CAF50</color>
+    <color name="chart_crossbred">#2196F3</color>
+    <color name="chart_indigenous">#FF9800</color>
+    <color name="chart_forage">#8BC34A</color>
+    <color name="chart_temperature">#FF5722</color>
+    <color name="chart_sunshine">#FFC107</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#6A1B9A</color>
+    <color name="gradient_middle">#AB47BC</color>
+    <color name="gradient_end">#E1BEE7</color>
+
+    <!-- Semantic Colors -->
+    <color name="semantic_positive">#4CAF50</color>
+    <color name="semantic_negative">#F44336</color>
+    <color name="semantic_warning">#FF9800</color>
+    <color name="semantic_info">#2196F3</color>
+    <color name="semantic_neutral">#9E9E9E</color>
+
+
+</resources>
